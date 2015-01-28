@@ -1,1 +1,2 @@
-Welcome to the phperge wiki!
+English wiki
+Русская вики
